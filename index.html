@@ -1,0 +1,135 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="theme-color" content="#070916" />
+  <meta name="description"
+    content="NEXUS — a glimpse into the human-machine future. Explore the next evolution of intelligence." />
+  <title>NEXUS — Beyond Human</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+
+<body>
+  <header class="container nav">
+    <a class="logo" href="#home" aria-label="Nexus home">NEX<span>U</span>S<span>.</span></a>
+    <nav class="nav-links" aria-label="Main navigation"><a href="#vision">Vision</a><a href="#systems">Systems</a><a
+        href="#mission">Mission</a></nav>
+    <a class="nav-cta" href="#explore">ENTER THE FUTURE</a>
+  </header>
+  <main>
+    <section class="container hero" id="home">
+      <div class="hero-copy reveal">
+        <div class="eyebrow">Humanity // Next Protocol</div>
+        <h1>BEYOND<br /><span class="gradient">HUMAN.</span></h1>
+        <p>What happens when human imagination meets machine intelligence? Step into a new era where biology and
+          technology connect to unlock extraordinary possibilities.</p>
+        <div class="hero-actions"><a class="btn primary" href="#vision">EXPLORE THE VISION</a><a class="btn secondary"
+            href="#systems">DISCOVER SYSTEMS</a></div>
+        <div class="micro">SYSTEM STATUS: <span style="color:var(--cyan)">ONLINE</span> &nbsp; // &nbsp; FUTURE IS
+          LOADING...</div>
+      </div>
+      <div class="visual reveal" aria-label="Stylized futuristic cyborg illustration">
+        <div class="orb"></div>
+        <div class="corner c1"></div>
+        <div class="corner c2"></div>
+        <div class="robot">
+          <div class="robot-head"><i class="eye left"></i><i class="eye right"></i>
+            <div class="jaw"></div>
+          </div>
+          <div class="neck"></div>
+          <div class="shoulders"></div>
+          <div class="chest-light"></div>
+        </div>
+        <div class="scan"></div>
+        <div class="float-tag tag-one">AI CORE // 99.8%</div>
+        <div class="float-tag tag-two">NEURAL LINK // ACTIVE</div>
+      </div>
+    </section>
+    <section id="vision">
+      <div class="container">
+        <div class="section-head reveal">
+          <div class="eyebrow">A new dimension</div>
+          <h2>THE FUTURE IS <span class="gradient">HYBRID</span></h2>
+          <p>Technology should not replace what makes us human. It should amplify our creativity, curiosity and ability
+            to solve the challenges of tomorrow.</p>
+        </div>
+        <div class="cards" id="systems">
+          <article class="card reveal">
+            <div class="icon">◈</div>
+            <h3>NEURAL INTERFACE</h3>
+            <p>Imagine seamless communication between people and intelligent systems, making digital experiences feel
+              more natural.</p>
+          </article>
+          <article class="card reveal">
+            <div class="icon">⌘</div>
+            <h3>AI INTELLIGENCE</h3>
+            <p>Discover how adaptive algorithms can turn complex information into useful insights and smarter decisions.
+            </p>
+          </article>
+          <article class="card reveal">
+            <div class="icon">⟡</div>
+            <h3>ROBOTIC PRECISION</h3>
+            <p>Explore machines designed to assist people, take on difficult tasks and expand what teams can accomplish.
+            </p>
+          </article>
+          <article class="card reveal">
+            <div class="icon">⌬</div>
+            <h3>CYBER SECURITY</h3>
+            <p>Build trust in a connected world through resilient systems, privacy-aware design and responsible
+              innovation.</p>
+          </article>
+          <article class="card reveal">
+            <div class="icon">✧</div>
+            <h3>HUMAN AUGMENTATION</h3>
+            <p>Consider the possibilities of assistive technology that supports human abilities, accessibility and
+              wellbeing.</p>
+          </article>
+          <article class="card reveal">
+            <div class="icon">⟁</div>
+            <h3>FUTURE MOBILITY</h3>
+            <p>Reimagine intelligent transport and connected infrastructure for safer, more efficient communities.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+    <section id="mission">
+      <div class="container mission">
+        <div class="mission-art reveal">
+          <div class="core">NEXUS</div>
+        </div>
+        <div class="mission-copy reveal">
+          <div class="eyebrow">Our mission // 001</div>
+          <h2>INNOVATION WITH A <span class="gradient">HUMAN CORE.</span></h2>
+          <p>NEXUS is a concept landing page celebrating the intersection of people, creativity and emerging technology.
+            The next leap forward is not simply about building smarter machines — it is about using innovation
+            thoughtfully.</p>
+          <p>Question boldly. Experiment responsibly. Create a future that works for everyone.</p>
+          <div class="stats">
+            <div class="stat"><strong>1</strong><span>Think boldly</span></div>
+            <div class="stat"><strong>2</strong><span>Build responsibly</span></div>
+            <div class="stat"><strong>∞</strong><span>Imagine more</span></div>
+          </div>
+        </div>
+      </div>
+    </section>
+    <section class="container" id="explore">
+      <div class="cta-panel reveal">
+        <div class="eyebrow" style="justify-content:center">Your future starts here</div>
+        <h2>READY TO <span class="gradient">EVOLVE?</span></h2>
+        <p>The future is not waiting to be discovered. It is waiting to be designed. Bring your curiosity and help shape
+          what comes next.</p><a class="btn primary" href="#home">RESTART EXPERIENCE ↑</a>
+      </div>
+    </section>
+  </main>
+  <footer class="container footer"><b>NEXUS<span style="color:var(--cyan)">.</span></b><span>Concept experience ·
+      Designed for the future</span><span>© <span id="year"></span> NEXUS</span></footer>
+  <script>
+    document.getElementById('year').textContent = new Date().getFullYear();
+    const observer = new IntersectionObserver(entries => entries.forEach(entry => { if (entry.isIntersecting) { entry.target.classList.add('visible'); observer.unobserve(entry.target); } }), { threshold: 0.12 });
+    document.querySelectorAll('.reveal').forEach(el => observer.observe(el));
+  </script>
+</body>
+
+</html>
