@@ -427,18 +427,6 @@ section {
     box-shadow: 0 0 0 15px rgba(93, 244, 255, .025), 0 0 0 30px rgba(93, 244, 255, .02)
 }
 
-.icon {
-    width: 48px;
-    height: 48px;
-    display: grid;
-    place-items: center;
-    color: var(--cyan);
-    border: 1px solid rgba(93, 244, 255, .35);
-    font-size: 1.4rem;
-    margin-bottom: 22px;
-    background: rgba(93, 244, 255, .06)
-}
-
 .card h3 {
     font: 600 1rem Orbitron, sans-serif;
     margin-bottom: 12px
@@ -505,29 +493,6 @@ section {
     color: var(--muted);
     line-height: 1.85;
     margin-bottom: 18px
-}
-
-.stats {
-    display: grid;
-    grid-template-columns: repeat(3, 1fr);
-    gap: 12px;
-    margin-top: 28px
-}
-
-.stat {
-    border-left: 2px solid var(--cyan);
-    padding-left: 13px
-}
-
-.stat strong {
-    display: block;
-    font: 700 1.4rem Orbitron, sans-serif;
-    color: var(--cyan)
-}
-
-.stat span {
-    font-size: .75rem;
-    color: var(--muted)
 }
 
 .cta-panel {
